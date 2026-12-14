@@ -1,0 +1,27 @@
+/* Ember Banner page shell: centre the fixed 1280x800 canvas, scale to fit. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #14100b radial-gradient(1200px 700px at 50% 30%, #2b1d12 0%, #14100b 70%);
+  font-family: Verdana, Geneva, sans-serif;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+#game {
+  width: min(1280px, 100%);
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 2px #8a6a3b;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
